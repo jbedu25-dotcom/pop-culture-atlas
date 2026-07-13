@@ -1,15 +1,473 @@
-# pop-culture-atlas
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>K-POP 소개 페이지</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#020617',
+              900: '#0f172a',
+              800: '#1e293b',
+            },
+            electric: {
+              400: '#38bdf8',
+              500: '#0ea5e9',
+              600: '#0284c7',
+            },
+          },
+          boxShadow: {
+            glow: '0 0 0 1px rgba(56, 189, 248, 0.15), 0 20px 60px rgba(2, 132, 199, 0.22)',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+  <body class="min-h-screen bg-navy-950 text-slate-100 antialiased overflow-x-hidden">
+  <div class="fixed inset-0 -z-10 overflow-hidden">
+    <div class="absolute -top-24 left-[-8rem] h-80 w-80 rounded-full bg-electric-500/25 blur-3xl"></div>
+    <div class="absolute top-8 right-[-6rem] h-72 w-72 rounded-full bg-cyan-300/20 blur-3xl"></div>
+    <div class="absolute bottom-[-7rem] left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-blue-700/20 blur-3xl"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(56,189,248,0.12),_transparent_28%),radial-gradient(circle_at_bottom,_rgba(14,165,233,0.1),_transparent_35%)]"></div>
+  </div>
 
-## 이것이 마크다운이다
+  <main class="mx-auto flex min-h-screen w-full max-w-6xl flex-col px-4 py-6 sm:px-6 lg:px-8">
+    <nav class="sticky top-4 z-20 mb-6 rounded-[2rem] border border-cyan-200/15 bg-slate-950/80 px-4 py-4 shadow-[0_24px_70px_rgba(0,0,0,0.34),inset_0_1px_0_rgba(255,255,255,0.06)] backdrop-blur-2xl">
+      <div class="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+        <div class="flex items-center gap-3">
+          <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-cyan-300 via-sky-400 to-blue-600 text-sm font-black text-slate-950 shadow-[0_14px_30px_rgba(14,165,233,0.35)]">
+            P
+          </div>
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-200">Pop Culture Hub</p>
+            <p class="text-sm text-slate-400">한국 · 미국 · 영국 · 일본 · 라틴 팝을 한 번에</p>
+          </div>
+        </div>
 
-### 이것이 웹 배포이다. 
+        <div class="flex gap-2 overflow-x-auto pb-1 lg:pb-0">
+          <a href="./index.html" aria-current="page" class="shrink-0 rounded-full border border-cyan-300/25 bg-cyan-300/12 px-4 py-2 text-sm font-semibold text-cyan-100 shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
+            K-POP
+          </a>
+          <a href="./usa-pop.html" class="shrink-0 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm font-semibold text-slate-300 transition hover:border-cyan-300/25 hover:bg-white/10 hover:text-white">
+            미국 팝
+          </a>
+          <a href="./uk-pop.html" class="shrink-0 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm font-semibold text-slate-300 transition hover:border-cyan-300/25 hover:bg-white/10 hover:text-white">
+            영국 팝
+          </a>
+          <a href="./japan-pop.html" class="shrink-0 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm font-semibold text-slate-300 transition hover:border-cyan-300/25 hover:bg-white/10 hover:text-white">
+            일본 팝
+          </a>
+          <a href="./latin-pop.html" class="shrink-0 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm font-semibold text-slate-300 transition hover:border-cyan-300/25 hover:bg-white/10 hover:text-white">
+            라틴 팝
+          </a>
+        </div>
+      </div>
 
-#### 주의! static 한 웹사이트만 이런 식으로 배포 가능하다.
+      <div class="mt-4 flex flex-wrap items-center gap-2 text-xs text-slate-400">
+        <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1">내용 준비 중</span>
+        <span class="rounded-full border border-cyan-300/15 bg-cyan-300/10 px-3 py-1 text-cyan-100">디자인 먼저 배치</span>
+        <span class="rounded-full border border-blue-300/15 bg-blue-300/10 px-3 py-1 text-sky-100">추후 섹션 연결 가능</span>
+      </div>
+    </nav>
 
-<h1>Pop Culture Atlas</h1>
+    <section class="relative overflow-hidden rounded-[2rem] border border-cyan-200/15 bg-slate-950/75 p-6 shadow-[0_24px_80px_rgba(2,132,199,0.26),inset_0_1px_0_rgba(255,255,255,0.08)] backdrop-blur-2xl ring-1 ring-white/5 sm:p-8 lg:p-10">
+      <div class="absolute inset-0 bg-[linear-gradient(135deg,rgba(56,189,248,0.22),transparent_38%,rgba(14,165,233,0.12)),radial-gradient(circle_at_top_right,rgba(125,211,252,0.14),transparent_24%),radial-gradient(circle_at_bottom_left,rgba(59,130,246,0.12),transparent_30%)]"></div>
+      <div class="relative">
+        <div class="inline-flex items-center gap-2 rounded-full border border-cyan-300/20 bg-cyan-300/12 px-4 py-2 text-sm text-cyan-100 shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]">
+          <span class="h-2 w-2 rounded-full bg-cyan-300 shadow-[0_0_14px_rgba(125,211,252,0.9)]"></span>
+          Global Music · K-POP
+        </div>
 
-<h2>이것이 HTML 이다</h2>
+        <div class="mt-6 grid gap-8 lg:grid-cols-[1.25fr_0.75fr] lg:items-center">
+          <div>
+            <h1 class="max-w-3xl text-4xl font-black tracking-tight text-white sm:text-5xl lg:text-6xl">
+              세상을 밝히는
+              <span class="bg-gradient-to-r from-cyan-200 via-sky-400 to-blue-500 bg-clip-text text-transparent">
+                K-POP의 에너지
+              </span>
+            </h1>
+            <p class="mt-5 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
+              K-POP은 강렬한 퍼포먼스, 중독성 있는 멜로디, 세련된 비주얼이 결합된 한국 대중음악입니다.
+              음악을 넘어 패션, 안무, 팬 문화까지 하나의 글로벌 문화로 확장되고 있어요.
+            </p>
 
-<h3>이것이 웹 서버를 통한 웹 호스팅이다</h3>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="#features" class="inline-flex items-center rounded-full bg-cyan-400 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-300">
+                특징 보기
+              </a>
+              <a href="#artists" class="inline-flex items-center rounded-full border border-white/15 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:border-cyan-300/40 hover:bg-white/10">
+                추천 아티스트
+              </a>
+            </div>
+          </div>
 
-<h4>주의! static한 웹사이트만 배포 가능하다.</h4>
+          <div class="grid gap-4">
+            <div class="overflow-hidden rounded-[1.75rem] border border-cyan-200/15 bg-slate-950/80 p-5 shadow-[0_20px_60px_rgba(0,0,0,0.4),inset_0_1px_0_rgba(255,255,255,0.08)]">
+              <div class="flex items-center justify-between gap-4">
+                <div>
+                  <p class="text-sm text-cyan-200">대한민국 국기</p>
+                  <p class="mt-1 text-lg font-semibold">위키미디어에서 가져온 태극기</p>
+                </div>
+                <span class="rounded-full border border-cyan-300/20 bg-cyan-300/10 px-3 py-1 text-xs text-cyan-100">Wikimedia</span>
+              </div>
+              <div class="mt-4 rounded-2xl border border-white/10 bg-black/20 p-4">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/0/09/Flag_of_South_Korea.svg"
+                  alt="대한민국 국기"
+                  class="mx-auto h-44 w-full max-w-[320px] object-contain drop-shadow-[0_16px_30px_rgba(0,0,0,0.45)]"
+                />
+              </div>
+            </div>
+            <div class="rounded-[1.75rem] border border-white/10 bg-slate-900/80 p-5 shadow-[0_20px_60px_rgba(0,0,0,0.4),inset_0_1px_0_rgba(255,255,255,0.08)]">
+              <p class="text-sm text-cyan-200">퍼포먼스</p>
+              <p class="mt-2 text-lg font-semibold">무대를 작품처럼 완성하는 정교한 안무</p>
+            </div>
+            <div class="rounded-[1.75rem] border border-white/10 bg-slate-900/80 p-5 shadow-[0_20px_60px_rgba(0,0,0,0.4),inset_0_1px_0_rgba(255,255,255,0.08)]">
+              <p class="text-sm text-cyan-200">팬 문화</p>
+              <p class="mt-2 text-lg font-semibold">응원봉, 커뮤니티, 소통이 함께 만드는 참여형 문화</p>
+            </div>
+            <div class="rounded-[1.75rem] border border-white/10 bg-slate-900/80 p-5 shadow-[0_20px_60px_rgba(0,0,0,0.4),inset_0_1px_0_rgba(255,255,255,0.08)]">
+              <p class="text-sm text-cyan-200">글로벌 영향력</p>
+              <p class="mt-2 text-lg font-semibold">전 세계 차트와 무대를 동시에 움직이는 존재감</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="mt-6 grid gap-6 lg:grid-cols-3">
+      <article class="group rounded-[2rem] border border-cyan-200/15 bg-slate-950/70 p-6 shadow-[0_22px_60px_rgba(0,0,0,0.35),inset_0_1px_0_rgba(255,255,255,0.06)] transition hover:-translate-y-1 hover:border-cyan-300/30 hover:bg-slate-900/80">
+        <div class="inline-flex rounded-full bg-cyan-400/15 px-3 py-1 text-xs font-semibold text-cyan-200">
+          음악
+        </div>
+        <h2 class="mt-4 text-2xl font-bold">장르의 믹스</h2>
+        <ul class="mt-4 space-y-3 text-slate-300">
+          <li>댄스, 힙합, EDM, R&B 등 다양한 스타일</li>
+          <li>귀에 남는 훅과 다채로운 편곡</li>
+          <li>한국어와 영어가 섞인 세련된 가사</li>
+        </ul>
+      </article>
+
+      <article class="group rounded-[2rem] border border-cyan-200/15 bg-slate-950/70 p-6 shadow-[0_22px_60px_rgba(0,0,0,0.35),inset_0_1px_0_rgba(255,255,255,0.06)] transition hover:-translate-y-1 hover:border-cyan-300/30 hover:bg-slate-900/80">
+        <div class="inline-flex rounded-full bg-blue-400/15 px-3 py-1 text-xs font-semibold text-sky-200">
+          무대
+        </div>
+        <h2 class="mt-4 text-2xl font-bold">완성도 높은 퍼포먼스</h2>
+        <ul class="mt-4 space-y-3 text-slate-300">
+          <li>칼군무와 포인트 동작의 강한 인상</li>
+          <li>의상, 조명, 영상이 어우러진 연출</li>
+          <li>컴백마다 새로운 콘셉트와 세계관</li>
+        </ul>
+      </article>
+
+      <article class="group rounded-[2rem] border border-cyan-200/15 bg-slate-950/70 p-6 shadow-[0_22px_60px_rgba(0,0,0,0.35),inset_0_1px_0_rgba(255,255,255,0.06)] transition hover:-translate-y-1 hover:border-cyan-300/30 hover:bg-slate-900/80">
+        <div class="inline-flex rounded-full bg-indigo-400/15 px-3 py-1 text-xs font-semibold text-indigo-200">
+          문화
+        </div>
+        <h2 class="mt-4 text-2xl font-bold">함께 만드는 팬덤</h2>
+        <ul class="mt-4 space-y-3 text-slate-300">
+          <li>팬미팅, 라이브 방송, SNS로 이어지는 소통</li>
+          <li>팬아트와 커버댄스로 확장되는 참여</li>
+          <li>아티스트와 팬이 함께 성장하는 관계</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="mt-6 rounded-[2rem] border border-cyan-200/15 bg-slate-950/80 p-6 shadow-[0_24px_70px_rgba(0,0,0,0.38),inset_0_1px_0_rgba(255,255,255,0.06)]">
+      <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-200">Overview</p>
+          <h2 class="mt-2 text-2xl font-bold sm:text-3xl">K-pop은 어떻게 만들어지고, 왜 세계적으로 커졌을까?</h2>
+        </div>
+        <p class="max-w-2xl text-sm leading-6 text-slate-300">
+          한국 대중음악의 한 흐름으로 시작한 K-pop은, 아이돌 시스템과 디지털 플랫폼, 팬덤 문화가 결합하면서
+          전 세계가 함께 소비하는 문화로 자리 잡았습니다.
+        </p>
+      </div>
+
+      <div class="mt-6 grid gap-4 lg:grid-cols-4">
+        <div class="rounded-[1.4rem] border border-white/10 bg-white/5 p-5">
+          <p class="text-sm font-semibold text-cyan-200">정의</p>
+          <p class="mt-2 text-sm leading-6 text-slate-300">
+            한국에서 제작된 대중음악과 그 주변 문화를 포괄하는 개념으로, 아이돌 음악을 중심으로 널리 알려졌습니다.
+          </p>
+        </div>
+        <div class="rounded-[1.4rem] border border-white/10 bg-white/5 p-5">
+          <p class="text-sm font-semibold text-cyan-200">특징</p>
+          <p class="mt-2 text-sm leading-6 text-slate-300">
+            보컬, 랩, 퍼포먼스, 비주얼 콘셉트가 하나의 패키지처럼 구성되고, 뮤직비디오와 안무의 비중이 큽니다.
+          </p>
+        </div>
+        <div class="rounded-[1.4rem] border border-white/10 bg-white/5 p-5">
+          <p class="text-sm font-semibold text-cyan-200">성장 동력</p>
+          <p class="mt-2 text-sm leading-6 text-slate-300">
+            인터넷과 SNS, 유튜브 같은 플랫폼이 해외 팬들에게 빠르게 확산되는 통로가 되었습니다.
+          </p>
+        </div>
+        <div class="rounded-[1.4rem] border border-white/10 bg-white/5 p-5">
+          <p class="text-sm font-semibold text-cyan-200">팬덤</p>
+          <p class="mt-2 text-sm leading-6 text-slate-300">
+            팬들은 스트리밍, 번역, 응원, 커버댄스 등으로 문화의 확산에 직접 참여합니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-6 grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
+      <article class="overflow-hidden rounded-[2rem] border border-cyan-200/15 bg-slate-950/80 shadow-[0_24px_70px_rgba(0,0,0,0.38),inset_0_1px_0_rgba(255,255,255,0.06)]">
+        <div class="border-b border-white/10 bg-white/5 px-6 py-4">
+          <p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-200">BTS Photo</p>
+          <h2 class="mt-1 text-xl font-bold">위키미디어 사진으로 보는 BTS</h2>
+        </div>
+        <div class="p-6">
+          <div class="rounded-[1.5rem] border border-white/10 bg-black/20 p-4">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/BTS_during_a_White_House_press_conference_May_31%2C_2022_%28cropped%29.jpg/330px-BTS_during_a_White_House_press_conference_May_31%2C_2022_%28cropped%29.jpg"
+              alt="2022년 5월 31일 백악관 기자회견에 참석한 BTS"
+              class="h-auto w-full rounded-2xl object-cover shadow-[0_18px_40px_rgba(0,0,0,0.4)]"
+            />
+          </div>
+          <p class="mt-4 leading-7 text-slate-300">
+            BTS는 서울 출신의 7인조 그룹으로, 음악과 퍼포먼스, 팬 문화, 사회적 메시지를 하나의 브랜드처럼
+            결합해 전 세계 대중문화를 바꿔온 대표적인 K-POP 아티스트입니다.
+          </p>
+          <p class="mt-3 text-sm text-slate-400">
+            이미지 출처: Wikimedia Commons
+          </p>
+        </div>
+      </article>
+
+      <article class="rounded-[2rem] border border-cyan-200/15 bg-slate-950/80 p-6 shadow-[0_24px_70px_rgba(0,0,0,0.38),inset_0_1px_0_rgba(255,255,255,0.06)]">
+        <div class="flex items-center justify-between gap-4">
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-200">Members</p>
+            <h2 class="mt-1 text-2xl font-bold">멤버 소개</h2>
+          </div>
+          <div class="rounded-full border border-cyan-300/20 bg-cyan-300/10 px-3 py-1 text-xs text-cyan-100">
+            7인조 그룹
+          </div>
+        </div>
+
+        <div class="mt-6 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+          <div class="rounded-[1.35rem] border border-white/10 bg-white/5 p-4">
+            <strong class="block text-lg">RM</strong>
+            <p class="mt-2 text-sm leading-6 text-slate-300">리더, 래퍼, 작사·작곡을 이끄는 중심축</p>
+          </div>
+          <div class="rounded-[1.35rem] border border-white/10 bg-white/5 p-4">
+            <strong class="block text-lg">Jin</strong>
+            <p class="mt-2 text-sm leading-6 text-slate-300">맑은 보컬과 안정감 있는 무대 장악력</p>
+          </div>
+          <div class="rounded-[1.35rem] border border-white/10 bg-white/5 p-4">
+            <strong class="block text-lg">Suga</strong>
+            <p class="mt-2 text-sm leading-6 text-slate-300">날카로운 랩과 프로듀싱 감각이 강점</p>
+          </div>
+          <div class="rounded-[1.35rem] border border-white/10 bg-white/5 p-4">
+            <strong class="block text-lg">j-hope</strong>
+            <p class="mt-2 text-sm leading-6 text-slate-300">에너지 넘치는 퍼포먼스와 리듬감</p>
+          </div>
+          <div class="rounded-[1.35rem] border border-white/10 bg-white/5 p-4">
+            <strong class="block text-lg">Jimin</strong>
+            <p class="mt-2 text-sm leading-6 text-slate-300">섬세한 보컬과 우아한 무대 표현</p>
+          </div>
+          <div class="rounded-[1.35rem] border border-white/10 bg-white/5 p-4">
+            <strong class="block text-lg">V</strong>
+            <p class="mt-2 text-sm leading-6 text-slate-300">낮고 개성 있는 음색과 독창적인 분위기</p>
+          </div>
+          <div class="rounded-[1.35rem] border border-white/10 bg-white/5 p-4 sm:col-span-2 xl:col-span-3">
+            <strong class="block text-lg">Jung Kook</strong>
+            <p class="mt-2 text-sm leading-6 text-slate-300">
+              메인 보컬이자 퍼포먼스의 핵심. 안정적인 가창력과 폭넓은 표현력이 강점
+            </p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="mt-6 rounded-[2rem] border border-cyan-200/15 bg-slate-950/80 p-6 shadow-[0_24px_70px_rgba(0,0,0,0.38),inset_0_1px_0_rgba(255,255,255,0.06)]">
+      <p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-200">History</p>
+      <h2 class="mt-2 text-2xl font-bold">K-pop의 흐름을 한눈에 보기</h2>
+      <div class="mt-6 grid gap-4 lg:grid-cols-3">
+        <div class="rounded-[1.4rem] border border-white/10 bg-white/5 p-5">
+          <p class="text-sm font-semibold text-cyan-200">1990s~2000s</p>
+          <h3 class="mt-2 text-xl font-bold">아이돌 시스템의 확장</h3>
+          <p class="mt-3 text-sm leading-6 text-slate-300">
+            1세대와 2세대 아이돌을 거치며 기획형 그룹, 퍼포먼스, 팬클럽 문화가 본격적으로 자리 잡았습니다.
+          </p>
+        </div>
+        <div class="rounded-[1.4rem] border border-white/10 bg-white/5 p-5">
+          <p class="text-sm font-semibold text-cyan-200">2010s</p>
+          <h3 class="mt-2 text-xl font-bold">유튜브와 SNS의 세계화</h3>
+          <p class="mt-3 text-sm leading-6 text-slate-300">
+            뮤직비디오와 안무 영상이 빠르게 공유되며, 아시아를 넘어 북미와 유럽으로 팬층이 확장됐습니다.
+          </p>
+        </div>
+        <div class="rounded-[1.4rem] border border-white/10 bg-white/5 p-5">
+          <p class="text-sm font-semibold text-cyan-200">2020s</p>
+          <h3 class="mt-2 text-xl font-bold">글로벌 메인스트림 편입</h3>
+          <p class="mt-3 text-sm leading-6 text-slate-300">
+            세계 차트, 시상식, 브랜드 협업, 문화 외교까지 아우르며 한국 대중문화의 대표 아이콘이 되었습니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-6 grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
+      <article id="artists" class="rounded-[2rem] border border-cyan-200/15 bg-slate-950/80 p-6 shadow-[0_24px_70px_rgba(0,0,0,0.38),inset_0_1px_0_rgba(255,255,255,0.06)] backdrop-blur-2xl">
+        <div class="flex items-center justify-between gap-4">
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-200">Recommended</p>
+            <h2 class="mt-2 text-2xl font-bold">추천해서 보기 좋은 K-POP 아티스트</h2>
+          </div>
+          <div class="hidden rounded-full border border-cyan-300/20 bg-cyan-300/10 px-3 py-1 text-xs text-cyan-100 shadow-[inset_0_1px_0_rgba(255,255,255,0.08)] sm:block">
+            입문용 리스트
+          </div>
+        </div>
+
+        <div class="mt-6 grid gap-3">
+          <div class="flex items-center justify-between rounded-[1.5rem] border border-white/10 bg-white/5 px-4 py-4 transition hover:border-cyan-300/25 hover:bg-white/10">
+            <strong class="text-lg">BTS</strong>
+            <span class="text-sm text-slate-300">글로벌 영향력과 메시지</span>
+          </div>
+          <div class="flex items-center justify-between rounded-[1.5rem] border border-white/10 bg-white/5 px-4 py-4 transition hover:border-cyan-300/25 hover:bg-white/10">
+            <strong class="text-lg">BLACKPINK</strong>
+            <span class="text-sm text-slate-300">강렬한 퍼포먼스와 스타일</span>
+          </div>
+          <div class="flex items-center justify-between rounded-[1.5rem] border border-white/10 bg-white/5 px-4 py-4 transition hover:border-cyan-300/25 hover:bg-white/10">
+            <strong class="text-lg">SEVENTEEN</strong>
+            <span class="text-sm text-slate-300">자체 제작과 군무의 조화</span>
+          </div>
+          <div class="flex items-center justify-between rounded-[1.5rem] border border-white/10 bg-white/5 px-4 py-4 transition hover:border-cyan-300/25 hover:bg-white/10">
+            <strong class="text-lg">aespa</strong>
+            <span class="text-sm text-slate-300">미래지향적 콘셉트와 비주얼</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="rounded-[2rem] border border-cyan-200/15 bg-gradient-to-br from-cyan-400/15 via-sky-400/10 to-blue-500/15 p-6 shadow-[0_24px_70px_rgba(0,0,0,0.38),inset_0_1px_0_rgba(255,255,255,0.08)]">
+        <p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-200">How to enjoy</p>
+        <h2 class="mt-2 text-2xl font-bold">K-POP을 즐기는 방법</h2>
+        <p class="mt-4 leading-8 text-slate-300">
+          좋아하는 곡을 먼저 찾고, 뮤직비디오와 라이브 무대를 함께 보면 K-POP의 매력을 훨씬 풍부하게 느낄 수 있어요.
+          안무 영상을 따라 해보거나, 가사 해석을 찾아보는 것도 재미있는 입문 방법입니다.
+        </p>
+
+        <div class="mt-6 rounded-[1.5rem] border border-cyan-300/15 bg-slate-950/60 p-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)]">
+          <p class="text-sm font-semibold text-cyan-200">한 줄 요약</p>
+          <p class="mt-2 leading-7 text-slate-200">
+            K-POP은 음악, 무대, 팬 문화가 결합된 살아 있는 글로벌 엔터테인먼트입니다.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <section class="mt-6 grid gap-6 lg:grid-cols-[0.95fr_1.05fr]">
+      <article class="rounded-[2rem] border border-cyan-200/15 bg-slate-950/80 p-6 shadow-[0_24px_70px_rgba(0,0,0,0.38),inset_0_1px_0_rgba(255,255,255,0.06)]">
+        <p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-200">Awards</p>
+        <h2 class="mt-2 text-2xl font-bold">글로벌 수상 이력</h2>
+        <div class="mt-5 grid gap-3">
+          <div class="rounded-[1.35rem] border border-white/10 bg-white/5 px-4 py-4">
+            <strong class="block text-base">Billboard Music Awards</strong>
+            <p class="mt-1 text-sm leading-6 text-slate-300">Top Social Artist를 2017년부터 2021년까지 연속 수상하며 팬덤 파워를 증명</p>
+          </div>
+          <div class="rounded-[1.35rem] border border-white/10 bg-white/5 px-4 py-4">
+            <strong class="block text-base">American Music Awards</strong>
+            <p class="mt-1 text-sm leading-6 text-slate-300">아시아 가수 최초로 Artist of the Year를 수상하며 메인스트림 영향력을 입증</p>
+          </div>
+          <div class="rounded-[1.35rem] border border-white/10 bg-white/5 px-4 py-4">
+            <strong class="block text-base">Grammy Awards</strong>
+            <p class="mt-1 text-sm leading-6 text-slate-300">한국 가수 최초의 그래미 후보 지명과 무대 공연으로 장벽을 확장</p>
+          </div>
+          <div class="rounded-[1.35rem] border border-white/10 bg-white/5 px-4 py-4">
+            <strong class="block text-base">IFPI</strong>
+            <p class="mt-1 text-sm leading-6 text-slate-300">2020년과 2021년 Global Recording Artist of the Year에 선정</p>
+          </div>
+          <div class="rounded-[1.35rem] border border-white/10 bg-white/5 px-4 py-4">
+            <strong class="block text-base">국내 훈장</strong>
+            <p class="mt-1 text-sm leading-6 text-slate-300">2018년 옥관문화훈장을 수훈한 최연소 수상자 그룹</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="rounded-[2rem] border border-cyan-200/15 bg-gradient-to-br from-cyan-400/15 via-sky-400/10 to-blue-500/15 p-6 shadow-[0_24px_70px_rgba(0,0,0,0.38),inset_0_1px_0_rgba(255,255,255,0.08)]">
+        <p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-200">Impact</p>
+        <h2 class="mt-2 text-2xl font-bold">전 세계에 남긴 영향력</h2>
+        <div class="mt-5 grid gap-4 sm:grid-cols-2">
+          <div class="rounded-[1.4rem] border border-white/10 bg-slate-950/55 p-4">
+            <strong class="block text-base">문화 외교</strong>
+            <p class="mt-2 text-sm leading-6 text-slate-300">UN 연설과 대통령실 초청 등으로 청년 세대의 목소리를 세계 무대에 전달</p>
+          </div>
+          <div class="rounded-[1.4rem] border border-white/10 bg-slate-950/55 p-4">
+            <strong class="block text-base">글로벌 차트</strong>
+            <p class="mt-2 text-sm leading-6 text-slate-300">미국 빌보드 Hot 100, Billboard 200, 글로벌 차트에서 기록을 이어감</p>
+          </div>
+          <div class="rounded-[1.4rem] border border-white/10 bg-slate-950/55 p-4">
+            <strong class="block text-base">브랜드 파워</strong>
+            <p class="mt-2 text-sm leading-6 text-slate-300">패션, 전자, 자동차, 럭셔리 등 다양한 산업과 협업하며 파급력 확대</p>
+          </div>
+          <div class="rounded-[1.4rem] border border-white/10 bg-slate-950/55 p-4">
+            <strong class="block text-base">팬 문화</strong>
+            <p class="mt-2 text-sm leading-6 text-slate-300">ARMY의 조직적인 응원과 자발적 참여는 K-POP 팬덤 문화의 기준이 됨</p>
+          </div>
+        </div>
+        <div class="mt-5 rounded-[1.5rem] border border-cyan-300/15 bg-slate-950/55 p-5">
+          <p class="text-sm font-semibold text-cyan-200">핵심 요약</p>
+          <p class="mt-2 leading-7 text-slate-200">
+            BTS는 단순한 인기 그룹을 넘어, K-POP의 세계화와 한국 대중문화의 위상을 끌어올린 상징적인 아티스트입니다.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <section class="mt-6 grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
+      <article class="rounded-[2rem] border border-cyan-200/15 bg-slate-950/80 p-6 shadow-[0_24px_70px_rgba(0,0,0,0.38),inset_0_1px_0_rgba(255,255,255,0.06)]">
+        <p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-200">Style</p>
+        <h2 class="mt-2 text-2xl font-bold">K-pop이 가진 대표적인 스타일</h2>
+        <div class="mt-5 grid gap-3 sm:grid-cols-2">
+          <div class="rounded-[1.35rem] border border-white/10 bg-white/5 p-4">
+            <strong class="block text-base">장르 혼합</strong>
+            <p class="mt-2 text-sm leading-6 text-slate-300">팝, 힙합, EDM, R&B, 발라드가 자유롭게 섞이며 곡마다 색이 다릅니다.</p>
+          </div>
+          <div class="rounded-[1.35rem] border border-white/10 bg-white/5 p-4">
+            <strong class="block text-base">비주얼 콘셉트</strong>
+            <p class="mt-2 text-sm leading-6 text-slate-300">앨범, 의상, 세트, 색감이 하나의 세계관처럼 설계됩니다.</p>
+          </div>
+          <div class="rounded-[1.35rem] border border-white/10 bg-white/5 p-4">
+            <strong class="block text-base">안무 중심</strong>
+            <p class="mt-2 text-sm leading-6 text-slate-300">포인트 동작과 군무가 강한 인상을 남기며, 숏폼 콘텐츠와도 잘 맞습니다.</p>
+          </div>
+          <div class="rounded-[1.35rem] border border-white/10 bg-white/5 p-4">
+            <strong class="block text-base">팬 참여형 문화</strong>
+            <p class="mt-2 text-sm leading-6 text-slate-300">응원법, 커버댄스, 스트리밍, 번역 활동이 팬덤의 핵심 활동이 됩니다.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="rounded-[2rem] border border-cyan-200/15 bg-gradient-to-br from-cyan-400/15 via-sky-400/10 to-blue-500/15 p-6 shadow-[0_24px_70px_rgba(0,0,0,0.38),inset_0_1px_0_rgba(255,255,255,0.08)]">
+        <p class="text-sm font-semibold uppercase tracking-[0.24em] text-cyan-200">Note</p>
+        <h2 class="mt-2 text-2xl font-bold">알아두면 좋은 점</h2>
+        <p class="mt-4 leading-8 text-slate-300">
+          위키백과에서 소개하는 K-pop은 단순히 음악 장르만을 뜻하지 않고, 산업 구조와 팬덤, 미디어, 패션,
+          글로벌 시장까지 연결되는 문화적 현상으로 설명됩니다. 그래서 한 번만 들어도 끝나는 음악이 아니라,
+          무대와 영상, 팬 커뮤니티를 함께 볼 때 더 깊게 이해할 수 있어요.
+        </p>
+        <div class="mt-6 rounded-[1.5rem] border border-cyan-300/15 bg-slate-950/55 p-5">
+          <p class="text-sm font-semibold text-cyan-200">페이지 구성 의도</p>
+          <p class="mt-2 leading-7 text-slate-200">
+            이 홈페이지는 K-pop의 정의, 역사, 스타일, 세계적 영향력을 한 번에 읽히도록 재구성한 소개 페이지입니다.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <footer class="mt-6 rounded-[2rem] border border-cyan-200/15 bg-slate-950/70 px-6 py-5 text-center text-sm text-slate-400 backdrop-blur-2xl shadow-[0_18px_50px_rgba(0,0,0,0.3),inset_0_1px_0_rgba(255,255,255,0.06)]">
+      © 2026 K-POP 소개 페이지 · 내용을 참고해 더 확장된 소개형 홈페이지로 구성했습니다.
+    </footer>
+  </main>
+</body>
+</html>
